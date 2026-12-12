@@ -1,4 +1,4 @@
 plugins { id 'com.android.application' }
 android { namespace 'com.kmnav.lite'; compileSdk 35
- defaultConfig { applicationId 'com.kmnav.lite'; minSdk 26; targetSdk 32; versionCode 2; versionName '1.2' }
+ defaultConfig { applicationId 'com.kmnav.lite'; minSdk 26; targetSdk 32; versionCode 3; versionName '2.0' }
 }
