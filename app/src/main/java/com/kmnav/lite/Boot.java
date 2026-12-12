@@ -1,0 +1,1 @@
+package com.kmnav.lite;import android.content.*;import android.provider.Settings;public class Boot extends BroadcastReceiver {public void onReceive(Context c,Intent i){if(c.getSharedPreferences("nav",0).getBoolean("enabled",false)&&Settings.canDrawOverlays(c))c.startForegroundService(new Intent(c,Nav.class));}}
